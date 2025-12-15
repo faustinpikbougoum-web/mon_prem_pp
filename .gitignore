@@ -1,3 +1,29 @@
-# https://dart.dev/guides/libraries/private-files
-# Created by `dart pub`
+# Flutter / Dart
 .dart_tool/
+.packages
+.pub-cache/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+
+# Web
+web/.dart_tool/
+
+# Metadata
+.metadata
+
+# Logs
+*.log
